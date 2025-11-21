@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#3B82F6" />
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Earn money by sending SMS messages. Join thousands of users making extra income with SMS Earnings platform." />
+  <meta name="keywords" content="SMS, earnings, money, income, tasks, rewards, mobile" />
+  <meta name="author" content="SMS Earnings" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://smsearnings.com/" />
+  <meta property="og:title" content="SMS Earnings - Earn Money Sending SMS" />
+  <meta property="og:description" content="Join thousands earning extra income by completing SMS tasks. Safe, secure, and rewarding!" />
+  <meta property="og:image" content="%PUBLIC_URL%/og-image.png" />
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://smsearnings.com/" />
+  <meta property="twitter:title" content="SMS Earnings - Earn Money Sending SMS" />
+  <meta property="twitter:description" content="Join thousands earning extra income by completing SMS tasks. Safe, secure, and rewarding!" />
+  <meta property="twitter:image" content="%PUBLIC_URL%/twitter-image.png" />
+  
+  <!-- Apple Touch Icons -->
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  
+  <!-- Preload Critical Resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Security Headers -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  
+  <title>SMS Earnings - Earn Money Sending SMS</title>
+</head>
+<body>
+  <noscript>
+    <div style="text-align: center; padding: 50px; font-family: Arial, sans-serif;">
+      <h1>JavaScript Required</h1>
+      <p>You need to enable JavaScript to run this app.</p>
+      <p>Please enable JavaScript in your browser settings and reload the page.</p>
+    </div>
+  </noscript>
+  
+  <!-- Loading Screen -->
+  <div id="initial-loader" style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    font-family: 'Arial', sans-serif;
+  ">
+    <div style="
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(255,255,255,0.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s ease-in-out infinite;
+      margin-bottom: 20px;
+    "></div>
+    <h2 style="margin: 0; font-size: 24px; font-weight: 600;">SMS Earnings</h2>
+    <p style="margin: 8px 0 0 0; opacity: 0.8; font-size: 14px;">Loading your dashboard...</p>
+  </div>
+  
+  <style>
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    #initial-loader {
+      transition: opacity 0.5s ease-out;
+    }
+  </style>
+  
+  <script>
+    // Hide loader when page is loaded
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        var loader = document.getElementById('initial-loader');
+        if (loader) {
+          loader.style.opacity = '0';
+          setTimeout(function() {
+            loader.style.display = 'none';
+          }, 500);
+        }
+      }, 1000);
+    });
+  </script>
+  
+  <!-- React App Root -->
+  <div id="root"></div>
+  
+  <!-- Analytics Script (Replace with your analytics) -->
+  <!-- 
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+  -->
+</body>
+</html>
+
